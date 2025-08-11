@@ -1,0 +1,15 @@
+{
+    "id": "case-opener",
+    "name": "case-opener",
+    "description": "Case Opener is a plugin that allows the user to pay for a scrolling draw with a rarity prize to be won.",
+    "version": "1.0.0",
+    "url": "https://azuriom.com",
+    "authors": [
+        "Larceny | larceny.fr"
+    ],
+    "azuriom_api": "1.1.0",
+    "providers": [
+        "\\Azuriom\\Plugin\\CaseOpener\\Providers\\CaseOpenerServiceProvider",
+        "\\Azuriom\\Plugin\\CaseOpener\\Providers\\RouteServiceProvider"
+    ]
+}

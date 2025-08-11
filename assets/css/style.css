@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#cardList {
+  height: 100px;
+  width: 800px;
+  border: 2px solid black;
+  overflow: hidden;
+  white-space: nowrap;
+  background-color: rgba(7, 7, 7, 0.171);
+}
+
+.card-custom {
+  display: inline-block;
+  text-align: center;
+  border-left: 1px solid black;
+  border-right: 1px solid black;
+  width: 100px;
+  height: 100px;
+}
+
+.card-custom > img {
+  width: 100px;
+  height: 100px;
+}
+
+.arrow-down {
+  transform: translateX(-50%);
+  transform: translateY(100%);
+  z-index: 100; /* suffisant */
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 20px solid rgb(82, 82, 82);
+}
+
+#dialog-msg > img {
+  width: 150px;
+  height: 150px;
+}
+
+#dialog-msg {
+  text-align: center;
+}
+
+#unbox-area{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
